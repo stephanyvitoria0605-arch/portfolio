@@ -23,7 +23,7 @@ nav{
     padding: 20px 50px;
     margin:  0 2rem;
     background:rgba(255, 255, 255, 0.24) ;
-    backdrop-filter: blur (10);
+    backdrop-filter: blur (10px);
     border-bottom: 1px solid #979797;
     z-index: 100;
     display: flex;
@@ -44,4 +44,26 @@ nav ul li a{
     text-decoration: none;
     font-weight: 600px;
     transition: 0.3s;
+}
+
+nav ul li a:hover{
+    color:aqua
+}
+.hero{
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding-top: 80px;
+}
+.profile-img{
+    width: 180px;
+    height: auto;
+    border-radius: 25% ;
+    border:3px solid aqua;
+    margin-bottom: 20px;
+    transition: 0.3;
+    box-shadow: 0 0 4px 2px aqua;
 }
