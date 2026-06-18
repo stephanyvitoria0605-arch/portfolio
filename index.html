@@ -5,7 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Portfolio</title>
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="style2.css">
 </head>
 
 <body>
@@ -50,8 +50,6 @@
                     mollitia earum, perspiciatis aspernatur velit nulla placeat.<br>
                 </p>
             </div>
-
-
         </section>
 
         <section id="projetos" class="projects-selection">
@@ -60,17 +58,55 @@
 
                 <!--projeto 1-->
                 <div class="project-card">
-                    <img src="https://dummyimage.com/500x200/bd38bd/00aeff.png&text=portfolio" />
-                    <h3>Projeto 1</h3>
+                    <img src="panico.jpg" />
+                    <h3>panico</h3>
                     <p>
                         Lorem ipsum dolor sit amet consectetur adipisicing elit.
                     </p>
-                    <a herf='#' target="_blank">
+                    <a herf="" target="_blank">
                         <button>ver projeto</button>
                     </a>
                 </div>
                 <!-- projeto 2 -->
+
             </div>
+        </section>
+
+        <section id="contato" class="contact-section">
+            <h2>Contato</h2>
+            <form id="contact-form">
+                <!-- nome -->
+                <div class="form-group">
+                    <label for="name">Nome</label>
+                    <input type="text" id="name" placeholder="Seu nome" required>
+                </div>
+                <!-- mensagem -->
+                <div class="form-group">
+                    <label for="">Mensagem</label>
+                    <textarea name="" id="message" placeholder="Sua mensagem"></textarea>
+                </div>
+                <button type="submit" class="whatsapp">Enviar para o WhatsApp</button>
+            </form>
         </section>
     </main>
 </body>
+<script>
+    const form = document.getElementById('contact-form');
+
+    form.addEventListener('submit', (e) => {
+        e.preventDefault();
+
+        const name = document.getElementById('name').value;
+        const message = document.getElementById('message').value;
+        const phoneNumber = "5511943963191";
+
+        const text = `Olá, meu nome é ${name}.\n${message}`;
+        const encodedText = encodeURIComponent(text);
+        const whatsappUrl = `https://wa.me/${phoneNumber}?text=${encodedText}`;
+
+        window.open(whatsappUrl, '_blank');
+    });
+
+</script>
+
+</html>
